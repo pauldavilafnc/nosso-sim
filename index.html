@@ -44,6 +44,9 @@ body{background:var(--bg);font-size:14px;line-height:1.5;isolation:isolate}body:
 
 .advice-portrait img{position:absolute;inset:auto 0 0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:50% 0;}.advice-portrait{min-height:118px}.unlock-person.joanes{background-position:48% top}.unlock-person.daniele{background-position:50% top}
 </style>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
@@ -198,4 +201,5 @@ startApp();
 window.addEventListener('pagehide',()=>{if(unlocked)persist()});
 
 </script>
+<script>if ("serviceWorker" in navigator && location.protocol === "https:") { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(console.warn)); }</script>
 </body></html>
